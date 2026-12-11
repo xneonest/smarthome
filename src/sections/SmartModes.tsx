@@ -114,15 +114,23 @@ export default function SmartModes() {
           <div ref={imagesRef} className="lg:w-1/2 flex flex-col gap-6">
             <div className="mode-img rounded-[20px] overflow-hidden shadow-card">
               <img
-                src="/mode-morning-bedroom.jpg"
-                alt="Good Morning mode"
+                src="/mode-morning-bedroom.webp"
+                alt="Bedroom in Good Morning mode with curtains open and warm lighting"
+                width={1184}
+                height={864}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>
             <div className="mode-img rounded-[20px] overflow-hidden shadow-card">
               <img
-                src="/mode-night-bedroom.jpg"
-                alt="Good Night mode"
+                src="/mode-night-bedroom.webp"
+                alt="Bedroom in Good Night mode with dimmed lighting"
+                width={1184}
+                height={864}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>

@@ -111,8 +111,12 @@ export default function Protocols() {
 
             <div className="protocol-img rounded-[20px] overflow-hidden shadow-card">
               <img
-                src="/protocols-phone-app.jpg"
-                alt="Smart home app control"
+                src="/protocols-phone-app.webp"
+                alt="Neonest smart home app controlling lights and devices on a phone"
+                width={1184}
+                height={864}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>

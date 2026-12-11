@@ -28,12 +28,16 @@
 
   html {
     scroll-behavior: smooth;
+    /* Scroll-in animations start off-screen to the side; never let them widen the page. */
+    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   body {
     @apply bg-[#0D0D0F] text-white antialiased;
     font-family: 'Inter', system-ui, sans-serif;
     overflow-x: hidden;
+    overflow-x: clip;
   }
   
   ::selection {

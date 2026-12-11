@@ -68,7 +68,7 @@ export default function About() {
     <section
       ref={sectionRef}
       id="about"
-      className="section-padding bg-[#16161A]"
+      className="section-padding bg-[#16161A] overflow-hidden"
     >
       <div className="container-main">
         <div className="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
@@ -110,8 +110,12 @@ export default function About() {
           <div ref={imgRef} className="lg:w-[45%] w-full">
             <div className="rounded-[20px] overflow-hidden shadow-card">
               <img
-                src="/about-person-smart-home.jpg"
-                alt="Smart home lifestyle"
+                src="/about-person-smart-home.webp"
+                alt="Homeowner controlling lights from the Neonest smart home app"
+                width={864}
+                height={1184}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>

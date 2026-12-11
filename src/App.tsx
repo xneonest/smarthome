@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from '@studio-freight/lenis';
-import { Menu, X, Instagram, Linkedin, Youtube, Phone, Mail, MapPin, Globe } from 'lucide-react';
+import { Menu, X, Instagram, Linkedin, Youtube, Phone, Mail, MapPin, Globe, Star } from 'lucide-react';
 import NeonestLogo from './components/Logo';
 import ParticleCanvas from './components/ParticleCanvas';
 import Hero from './sections/Hero';
@@ -18,6 +18,7 @@ import Lifestyle from './sections/Lifestyle';
 import ClosingCTA from './sections/ClosingCTA';
 import Partners from './sections/Partners' ;
 import DemoVideo from './sections/Demovideo';
+import HomeGuide from './sections/HomeGuide';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -117,7 +118,9 @@ export default function App() {
 
           {/* Mobile Toggle */}
           <button
-            className="md:hidden text-white p-2"
+            className="md:hidden text-white p-2.5"
+            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileOpen}
             onClick={() => setMobileOpen(!mobileOpen)}
           >
             {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -170,6 +173,8 @@ export default function App() {
           </div>
         </div>
 
+        <HomeGuide />
+
         <ClosingCTA />
       </main>
 
@@ -192,14 +197,17 @@ export default function App() {
     {
       icon: Instagram,
       link: 'https://www.instagram.com/technometics',
+      label: 'Technometics on Instagram',
     },
     {
       icon: Linkedin,
       link: 'https://in.linkedin.com/company/technometics',
+      label: 'Technometics on LinkedIn',
     },
     {
       icon: Youtube,
       link: 'https://www.youtube.com/@technometics03',
+      label: 'Technometics on YouTube',
     },
   ].map((item, i) => {
     const Icon = item.icon
@@ -210,7 +218,8 @@ export default function App() {
         href={item.link}
         target="_blank"
         rel="noopener noreferrer"
-        className="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-white/40 hover:text-[#00E6C8] hover:bg-white/10 transition-all duration-200"
+        aria-label={item.label}
+        className="w-11 h-11 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:text-[#00E6C8] hover:bg-white/10 transition-all duration-200"
       >
         <Icon size={16} />
       </a>
@@ -223,7 +232,7 @@ export default function App() {
             {/* Services (crawlable links to service pages) */}
             <div>
               <h4 className="text-sm font-semibold text-white mb-4">Services</h4>
-              <ul className="space-y-2.5">
+              <ul className="space-y-1">
                 {[
                   { label: 'Plan Your Smart Home', href: '/plan-your-smart-home/' },
                   { label: 'AI Designer: Upload Drawings', href: '/smart-home-design/' },
@@ -235,7 +244,7 @@ export default function App() {
                   { label: 'Retrofit Automation (No Rewiring)', href: '/retrofit-home-automation/' },
                 ].map((item) => (
                   <li key={item.href}>
-                    <a href={item.href} className="text-sm text-white/50 hover:text-white/80 transition-colors">
+                    <a href={item.href} className="inline-block py-1.5 text-sm text-white/65 hover:text-white transition-colors">
                       {item.label}
                     </a>
                   </li>
@@ -246,17 +255,22 @@ export default function App() {
             {/* Company */}
             <div>
               <h4 className="text-sm font-semibold text-white mb-4">Company</h4>
-              <ul className="space-y-2.5">
+              <ul className="space-y-1">
                 {['About Us', 'Features', 'Lifestyle', 'Contact'].map((item) => (
                   <li key={item}>
                     <button
                       onClick={() => scrollTo(item === 'About Us' ? '#about' : item === 'Features' ? '#features' : item === 'Lifestyle' ? '#lifestyle' : '#contact')}
-                      className="text-sm text-white/50 hover:text-white/80 transition-colors"
+                      className="py-1.5 text-sm text-white/65 hover:text-white transition-colors"
                     >
                       {item}
                     </button>
                   </li>
                 ))}
+                <li>
+                  <a href="/privacy-policy/" className="inline-block py-1.5 text-sm text-white/65 hover:text-white transition-colors">
+                    Privacy Policy
+                  </a>
+                </li>
               </ul>
             </div>
 
@@ -276,6 +290,12 @@ export default function App() {
                   <Globe size={14} className="text-[#00E6C8] shrink-0" />
                   www.neonestx.com
                 </li>
+                <li className="flex items-center gap-2.5 text-sm text-white/50">
+                  <Star size={14} className="text-[#00E6C8] shrink-0" />
+                  <a href="https://share.google/8v79E6M1SfSW3bdJq" target="_blank" rel="noopener" className="py-1.5 hover:text-white/80">
+                    Neonest on Google: profile &amp; reviews
+                  </a>
+                </li>
                 <li className="flex items-start gap-2.5 text-sm text-white/50">
                   <MapPin size={14} className="text-[#00E6C8] shrink-0 mt-0.5" />
                   Neonest, Mumbai · Serving Mumbai, Navi Mumbai &amp; Thane
@@ -286,10 +306,17 @@ export default function App() {
 
           {/* Bottom Bar */}
           <div className="border-t border-white/[0.08] pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-            <p className="text-xs text-white/40">
-              © {new Date().getFullYear()} Neonest. Powered by Technometics. All rights reserved.
+            <p className="text-xs text-white/55">
+              © {new Date().getFullYear()} Neonest. Powered by{' '}
+              <a href="https://www.technometics.com/" target="_blank" rel="noopener" className="underline hover:text-white/70">
+                Technometics
+              </a>
+              . All rights reserved. ·{' '}
+              <a href="/privacy-policy/" className="underline hover:text-white/70">
+                Privacy Policy
+              </a>
             </p>
-            <p className="text-xs text-white/30">
+            <p className="text-xs text-white/45">
               Designed with precision. Built for the future.
             </p>
           </div>

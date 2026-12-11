@@ -87,8 +87,12 @@ export default function Lifestyle() {
           <div ref={imgRef} className="lg:w-[45%]">
             <div className="rounded-[20px] overflow-hidden shadow-card">
               <img
-                src="/lifestyle-living-room.jpg"
-                alt="Smart living room"
+                src="/lifestyle-living-room.webp"
+                alt="Living room with automated lighting scenes and curtains"
+                width={1184}
+                height={864}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>

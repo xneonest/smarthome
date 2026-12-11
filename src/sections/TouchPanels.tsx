@@ -132,7 +132,13 @@ export default function TouchPanels() {
 
   <img
     src="/products/panels/panels-flatlay.webp"
-    alt="Smart touch panels flatlay"
+    srcSet="/products/panels/panels-flatlay-800.webp 800w, /products/panels/panels-flatlay.webp 1600w"
+    sizes="(max-width: 1100px) 92vw, 1100px"
+    alt="Neonest smart touch panels in 3.5 inch, 4 inch and 6 inch sizes"
+    width={1600}
+    height={846}
+    loading="lazy"
+    decoding="async"
     className="w-full max-w-[1100px] h-auto object-contain"
   />
 
@@ -148,6 +154,10 @@ export default function TouchPanels() {
   <img
     src={device.image}
     alt={device.name}
+    width={80}
+    height={80}
+    loading="lazy"
+    decoding="async"
     className="w-full h-full object-contain"
   />
 

@@ -12,8 +12,8 @@ const sceneColors = {
   Night: 'rgba(0,60,120,0.30)',
 }
   const sectionRef = useRef<HTMLElement>(null);
-  const labelRef = useRef<HTMLHeadingElement>(null);
-  const headlineRef = useRef<HTMLParagraphElement>(null);
+  const labelRef = useRef<HTMLParagraphElement>(null);
+  const headlineRef = useRef<HTMLHeadingElement>(null);
   const subRef = useRef<HTMLParagraphElement>(null);
   const ctaRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -23,24 +23,9 @@ const sceneColors = {
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
-      if (bgRef.current) {
-        gsap.from(bgRef.current, { scale: 1.05, opacity: 0, duration: 0.8 });
-      }
-      if (labelRef.current) {
-        tl.from(labelRef.current, { y: 30, opacity: 0, filter: 'blur(8px)', duration: 0.6 }, 0.2);
-      }
-      if (headlineRef.current) {
-        const words = headlineRef.current.querySelectorAll('.word');
-        tl.from(words, { y: 40, opacity: 0, stagger: 0.08, duration: 0.8 }, 0.3);
-      }
-      if (subRef.current) {
-        tl.from(subRef.current, { y: 30, opacity: 0, duration: 0.6 }, 0.6);
-      }
-      if (ctaRef.current) {
-        tl.from(ctaRef.current, { y: 20, opacity: 0, scale: 0.9, duration: 0.5 }, 0.8);
-      }
+      // Hero text and image are the LCP elements: they render immediately (no fade-in).
       if (cardRef.current) {
-        tl.from(cardRef.current, { x: 80, opacity: 0, duration: 1 }, 1.0);
+        tl.from(cardRef.current, { y: 30, opacity: 0, duration: 0.8 }, 0.4);
       }
     }, sectionRef);
 
@@ -54,16 +39,20 @@ const sceneColors = {
       className="relative min-h-[115vh] md:min-h-screen flex items-center justify-center overflow-hidden"
     >
       {/* Background Image */}
-      <div
-  ref={bgRef}
-  className="absolute inset-0 z-0 transition-all duration-700"
-  style={{
-    backgroundImage: 'url(/hero-living-room.jpg)',
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    filter: `brightness(${0.7 + brightness / 100})`,
-  }}
-/>
+      <div ref={bgRef} className="absolute inset-0 z-0">
+        <img
+          src="/hero-living-room.webp"
+          srcSet="/hero-living-room-768.webp 768w, /hero-living-room.webp 1344w"
+          sizes="100vw"
+          width={1344}
+          height={768}
+          alt="Living room with Neonest smart lighting, motorised curtains and touch panel control"
+          fetchPriority="high"
+          decoding="async"
+          className="w-full h-full object-cover transition-all duration-700"
+          style={{ filter: `brightness(${0.7 + brightness / 100})` }}
+        />
+      </div>
 
       {/* Dark Overlays */}
 
@@ -71,7 +60,7 @@ const sceneColors = {
   className="absolute inset-0 z-[1] pointer-events-none"
   style={{
     background:
-      'linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.75))',
+      'linear-gradient(to bottom, rgba(0,0,0,0.48), rgba(0,0,0,0.8))',
   }}
 />
 
@@ -98,26 +87,25 @@ const sceneColors = {
 />
       {/* Content */}
       <div className="relative z-10 container-main text-center flex flex-col items-center pt-20 md:pt-0 md:-translate-y-10">
-        <h1
+        <p
           ref={labelRef}
-          className="label-style text-[#00E6C8] mb-6"
+          className="text-sm font-semibold uppercase tracking-[0.14em] text-[#00E6C8] mb-6"
         >
-          Smart Home Automation in Mumbai, Navi Mumbai &amp; Thane
+          Mumbai · Navi Mumbai · Thane
+        </p>
+
+        <h1 ref={headlineRef} className="mb-6">
+          <span className="block text-[clamp(36px,10vw,88px)] md:text-[clamp(48px,6vw,88px)] font-bold leading-[0.95] tracking-[-0.03em] text-white text-glow">
+            Your Home, Your Way
+          </span>
+          <span className="block mt-5 text-[clamp(19px,4.8vw,26px)] md:text-[clamp(22px,2.1vw,30px)] font-semibold leading-snug tracking-[-0.01em] text-white">
+            Smart Home Automation in Mumbai, Navi Mumbai &amp; Thane
+          </span>
         </h1>
 
         <p
-          ref={headlineRef}
-          className="text-[clamp(36px,10vw,88px)] md:text-[clamp(48px,6vw,88px)] font-bold leading-[0.95] tracking-[-0.03em] text-white text-glow mb-6"
-        >
-          <span className="word inline-block">Your</span>{' '}
-          <span className="word inline-block">Home,</span>{' '}
-          <span className="word inline-block">Your</span>{' '}
-          <span className="word inline-block">Way</span>
-        </p>
-
-        <p
           ref={subRef}
-          className="text-lg md:text-xl text-white/65 max-w-[560px] mb-10 leading-relaxed"
+          className="text-lg md:text-xl text-white/90 max-w-[600px] mb-10 leading-relaxed"
         >
           Premium smart home automation for apartments and villas — lighting, smart locks, touch panels, curtains and security, designed and installed by Neonest.
         </p>
@@ -172,7 +160,7 @@ const sceneColors = {
           className={`cursor-pointer text-xs px-3 py-1.5 rounded-full transition-all duration-300 ${
             scene === item
               ? 'bg-[#00E6C8] text-black border border-[#00E6C8]'
-              : 'bg-white/5 text-white/60 border border-white/10 hover:border-white/20'
+              : 'bg-white/10 text-white/85 border border-white/15 hover:border-white/30'
           }`}
         >
           {item}
@@ -181,7 +169,7 @@ const sceneColors = {
     </div>
 
     <div className="flex items-center gap-3">
-      <span className="text-xs text-white/40">
+      <span className="text-xs text-white/70">
         Brightness
       </span>
 
@@ -191,7 +179,8 @@ const sceneColors = {
         max="100"
         value={brightness}
         onChange={(e) => setBrightness(Number(e.target.value))}
-        className="flex-1 accent-[#00E6C8]"
+        aria-label="Living room brightness"
+        className="flex-1 accent-[#00E6C8] h-6"
       />
 
       <span className="text-xs text-white/60 font-mono">
@@ -206,7 +195,7 @@ const sceneColors = {
 {/* Desktop Floating Card */}
 <div
   ref={cardRef}
-  className="hidden md:block absolute bottom-16 right-8 lg:right-16 z-10"
+  className="hidden md:block absolute bottom-16 right-24 lg:right-28 z-10"
 >
   <div className="glass rounded-2xl relative z-[100] p-5 w-[280px] border border-white/10 shadow-float">
 
@@ -234,7 +223,7 @@ const sceneColors = {
           className={`cursor-pointer text-xs px-3 py-1.5 rounded-full transition-all duration-300 ${
             scene === item
               ? 'bg-[#00E6C8] text-black border border-[#00E6C8]'
-              : 'bg-white/5 text-white/60 border border-white/10 hover:border-white/20'
+              : 'bg-white/10 text-white/85 border border-white/15 hover:border-white/30'
           }`}
         >
           {item}
@@ -243,7 +232,7 @@ const sceneColors = {
     </div>
 
     <div className="flex items-center gap-3">
-      <span className="text-xs text-white/40">
+      <span className="text-xs text-white/70">
         Brightness
       </span>
 
@@ -253,7 +242,8 @@ const sceneColors = {
         max="100"
         value={brightness}
         onChange={(e) => setBrightness(Number(e.target.value))}
-        className="flex-1 accent-[#00E6C8]"
+        aria-label="Living room brightness"
+        className="flex-1 accent-[#00E6C8] h-6"
       />
 
       <span className="text-xs text-white/60 font-mono">

@@ -135,8 +135,12 @@ export default function TouchSwitches() {
 
         <div ref={heroImgRef} className="rounded-[20px] overflow-hidden mb-10 shadow-card max-h-[380px]">
           <img
-            src="/switches-product.jpg"
-            alt="Smart touch switches"
+            src="/switches-product.webp"
+            alt="Neonest glass smart touch switches on a wall"
+            width={1344}
+            height={768}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover"
           />
         </div>
@@ -152,6 +156,10 @@ export default function TouchSwitches() {
   <img
     src={sw.image}
     alt={sw.name}
+    width={320}
+    height={160}
+    loading="lazy"
+    decoding="async"
     className="w-full h-full object-contain"
   />
 

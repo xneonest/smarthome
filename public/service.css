@@ -22,3 +22,10 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:32px 0 90px;color:rgba
 .crumb{font-size:15px;color:rgba(255,255,255,.5);margin-top:24px}.crumb a{color:rgba(255,255,255,.7)}
 .nn-logo circle{transform-origin:24px 24px}.nn-r1{animation:nnspin 8s linear infinite}.nn-r2{animation:nnspin 6s linear infinite reverse}@keyframes nnspin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.nn-logo circle{animation:none}}
 @media(max-width:640px){body{font-size:17px}header .btn{padding:10px 20px}.hero img{aspect-ratio:4/3}.hide-sm{display:none}.cta{padding:28px 18px}}
+/* product photos inside cards */
+.pimg{display:block;width:100%;height:160px;object-fit:contain;background:#fff;border-radius:12px;padding:10px;margin-bottom:14px}
+/* linked chips and comfortable tap targets (44px) */
+.areas li a{color:#fff;text-decoration:none;display:inline-block;padding:6px 2px}.areas li:has(a){padding:0 14px;border-color:rgba(0,230,200,.35)}
+.crumb a{display:inline-block;padding:10px 0}footer p{line-height:2.3;margin:6px 0}
+.card a,.ticks a,.steps a{text-underline-offset:3px}
+html{overflow-x:hidden;overflow-x:clip}

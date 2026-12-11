@@ -144,8 +144,12 @@ export default function SmartLocks() {
 
         <div className="rounded-[20px] overflow-hidden mb-10 shadow-card max-h-[420px]">
           <img
-            src="/locks-hero-product.jpg"
-            alt="Smart lock product"
+            src="/locks-hero-product.webp"
+            alt="Neonest smart door lock with fingerprint and keypad on a main door"
+            width={1344}
+            height={768}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover"
           />
         </div>
@@ -159,7 +163,11 @@ export default function SmartLocks() {
               <div className="h-[180px] bg-gradient-to-b from-[#1E1E24] to-[#0D0D0F] flex items-center justify-center p-4">
   <img
     src={lock.image}
-    alt={lock.name}
+    alt={`${lock.name} smart door lock`}
+    width={320}
+    height={180}
+    loading="lazy"
+    decoding="async"
     className="w-full h-full object-contain"
   />
 </div>

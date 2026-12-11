@@ -71,15 +71,19 @@ export default function ClosingCTA() {
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
       {/* Background */}
-      <div
-        ref={bgRef}
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: 'url(/closing-future-living.jpg)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-        }}
-      />
+      <div ref={bgRef} className="absolute inset-0 z-0">
+        <img
+          src="/closing-future-living.webp"
+          srcSet="/closing-future-living-768.webp 768w, /closing-future-living.webp 1344w"
+          sizes="100vw"
+          width={1344}
+          height={768}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="w-full h-full object-cover"
+        />
+      </div>
 
       {/* Overlays */}
       <div className="absolute inset-0 bg-[#0D0D0F]/60 z-[1]" />
