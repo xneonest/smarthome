@@ -1,0 +1,40 @@
+# Neonest
+
+> Neonest (neonestx.com) is a smart home automation company serving Mumbai, Navi Mumbai and Thane in India. It designs, supplies and installs smart lighting, digital door locks, glass touch switches and wall touch panels, curtain motors, AC and TV control, video door phones and home security for apartments and villas, controlled by app or voice.
+
+Key facts:
+
+- Service area: Mumbai city and suburbs, Navi Mumbai and Thane. Neonest visits the customer's home; the consultation and site visit are free.
+- Contact: phone and WhatsApp +91 94224 81711, email info@neonestx.com, website https://neonestx.com/
+- Works with Amazon Alexa, Google Home, Apple Home, Siri and SmartThings. Supports Matter, Zigbee, Thread, Wi-Fi and Bluetooth.
+- Two ways to automate: wired automation planned during construction or interiors, and retrofit automation for finished homes that needs no rewiring.
+- Packages are called Basic, Elite and Premium. Prices are not published; customers get a device-by-device quote after the free site visit.
+- Neonest is brought to India by Technometics (https://www.technometics.com/).
+- Neonest (neonestx.com) is not connected to other organisations with similar names, such as NeoNest preschools, Neonest hospitals, Neonest medical or NICU equipment makers, neonest.buzz or Neonest Infotech.
+
+Common questions:
+
+- Can a finished home be automated without rewiring? Yes, in most cases. Retrofit controllers are installed behind the existing switchboards, so there is no chasing of walls or repainting. Most rooms are done within a day.
+- How much does it cost? It depends on the number of rooms and devices. A single room or a smart lock costs far less than a full-home system. The exact price comes in a quote after the site visit.
+- How long does installation take? A smart lock or a single room usually takes a day. A full home depends on its size and on whether it is wired or wireless.
+- Do the switches work if the internet is down? Yes. Touch control works locally at the switch and Zigbee scenes run through the local gateway. Controlling the home from outside needs an internet connection.
+
+## Services
+
+- [Smart home automation in Mumbai](https://neonestx.com/smart-home-automation-mumbai/): Main service page: what Neonest automates, how a project runs step by step, areas served in Mumbai and FAQs.
+- [Home automation in Navi Mumbai](https://neonestx.com/home-automation-navi-mumbai/): Automation at possession and for existing flats in Vashi, Nerul, Kharghar, Panvel, Seawoods and nearby areas.
+- [Home automation in Thane](https://neonestx.com/home-automation-thane/): Whole-home scenes, curtain motors and wall panels for homes on Ghodbunder Road, Hiranandani Estate, Majiwada and nearby areas.
+- [Smart door locks](https://neonestx.com/smart-door-locks-mumbai/): Lock range (K300, K703, K390, K608, S200, L40, S3 Pro, S5 AI, S7 Villa, G1, H1), door-fit checklist, video doorbell and door phone.
+- [Smart touch switches and touch panels](https://neonestx.com/smart-switches-touch-panels/): Glass touch switch plates for 4M, 6M and 8M boxes, 3.5", 4" and 6" wall panels, scene controller and gateway.
+- [Retrofit home automation](https://neonestx.com/retrofit-home-automation/): How retrofit controllers make existing switches smart without rewiring, and when to choose retrofit or new wiring.
+
+## Tools
+
+- [Smart home planner](https://neonestx.com/plan-your-smart-home/): Free tool to pick a home size, choose products room by room and send the plan to Neonest for a site visit.
+- [AI smart home designer](https://neonestx.com/smart-home-design/): Free tool that reads an uploaded floor plan or electrical layout and produces a first room-by-room design. The design is a draft confirmed at a site visit.
+
+## Company
+
+- [Home page](https://neonestx.com/): Overview of Neonest, products, features and contact options.
+- [Neonest on Google](https://share.google/8v79E6M1SfSW3bdJq): Google Business Profile with reviews.
+- [Privacy policy](https://neonestx.com/privacy-policy/): How enquiry details and uploaded drawings are handled.
