@@ -47,7 +47,35 @@ const starts = [
   },
 ];
 
-const faqs = [
+const guides = [
+  {
+    title: 'What decides the cost',
+    href: '/smart-home-automation-cost-mumbai/',
+    text: 'Why there is no per-flat price, the six things that move a quote up or down, and how to get an exact figure.',
+  },
+  {
+    title: 'Wired vs wireless automation',
+    href: '/wired-vs-wireless-home-automation/',
+    text: 'How the two differ, how reliable wireless is, and which one fits a new, renovated or finished home.',
+  },
+  {
+    title: 'Smart door lock buying guide',
+    href: '/smart-door-lock-buying-guide/',
+    text: 'Door type, ways to unlock, video locks and battery backup, with the model that fits each door.',
+  },
+  {
+    title: 'Alexa, Google Home & Apple Home',
+    href: '/smart-home-voice-control-guide/',
+    text: 'What you can control by voice, which assistant to pick and what keeps working without the internet.',
+  },
+  {
+    title: 'For interior designers & builders',
+    href: '/for-interior-designers-builders/',
+    text: 'When to bring us in, which drawings we need and what we plan with you for a client home.',
+  },
+];
+
+export const faqs = [
   {
     q: 'What does Neonest do?',
     a: 'Neonest designs, supplies and installs smart home automation for apartments and villas in Mumbai, Navi Mumbai and Thane: lighting and scenes, digital door locks, touch switches and wall panels, curtain motors, AC and TV control, video door phones and security, all controlled by app or voice.',
@@ -114,6 +142,22 @@ export default function HomeGuide() {
             >
               <h3 className="text-lg font-semibold text-white mb-2">{s.title}</h3>
               <p className="text-base text-white/70 leading-relaxed">{s.text}</p>
+            </a>
+          ))}
+        </div>
+
+        <h2 className="text-[clamp(28px,3vw,42px)] font-semibold leading-[1.1] tracking-[-0.02em] text-white mb-8">
+          Guides before you decide
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-20">
+          {guides.map((g) => (
+            <a
+              key={g.href}
+              href={g.href}
+              className="block rounded-2xl border border-white/10 bg-[#141417] p-6 hover:border-[#00E6C8]/40 transition-colors duration-300"
+            >
+              <h3 className="text-lg font-semibold text-white mb-2">{g.title}</h3>
+              <p className="text-base text-white/70 leading-relaxed">{g.text}</p>
             </a>
           ))}
         </div>

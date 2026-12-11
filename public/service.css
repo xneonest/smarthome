@@ -29,3 +29,9 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:32px 0 90px;color:rgba
 .crumb a{display:inline-block;padding:10px 0}footer p{line-height:2.3;margin:6px 0}
 .card a,.ticks a,.steps a{text-underline-offset:3px}
 html{overflow-x:hidden;overflow-x:clip}
+/* comparison tables (scroll sideways inside their own box on small screens) */
+.tblwrap{overflow-x:auto;margin:20px 0;border:1px solid rgba(255,255,255,.1);border-radius:14px}
+.tbl{width:100%;border-collapse:collapse;min-width:540px;font-size:17px;line-height:1.55}
+.tbl th,.tbl td{text-align:left;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.tbl th{color:#fff;background:#141417;font-weight:600}.tbl td{color:rgba(255,255,255,.8)}.tbl td strong{color:#fff}.tbl tr:last-child td{border-bottom:0}
+@media(max-width:640px){.tblwrap{overflow:visible;border:0;border-radius:0}.tbl,.tbl tbody{display:block;min-width:0}.tbl thead{display:none}.tbl tr{display:block;background:#141417;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:14px 16px;margin-bottom:10px}.tbl td{display:block;padding:3px 0;border:0}.tbl td[data-label]::before{content:attr(data-label) ": ";color:rgba(255,255,255,.5);font-size:15px}}

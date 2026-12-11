@@ -242,6 +242,8 @@ export default function App() {
                   { label: 'Smart Door Locks', href: '/smart-door-locks-mumbai/' },
                   { label: 'Smart Switches & Touch Panels', href: '/smart-switches-touch-panels/' },
                   { label: 'Retrofit Automation (No Rewiring)', href: '/retrofit-home-automation/' },
+                  { label: 'Cost Guide', href: '/smart-home-automation-cost-mumbai/' },
+                  { label: 'For Designers & Builders', href: '/for-interior-designers-builders/' },
                 ].map((item) => (
                   <li key={item.href}>
                     <a href={item.href} className="inline-block py-1.5 text-sm text-white/65 hover:text-white transition-colors">

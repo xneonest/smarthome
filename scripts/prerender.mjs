@@ -8,13 +8,29 @@ const root = process.cwd();
 const htmlPath = path.join(root, 'dist', 'index.html');
 const MARKER = '<!--app-html-->';
 
-const { render } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
+const { render, homeFaqs } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
 const appHtml = render();
 
 let html = await readFile(htmlPath, 'utf8');
 if (!html.includes(MARKER)) throw new Error(`prerender: ${MARKER} not found in dist/index.html`);
 if (!appHtml.includes('<h1')) throw new Error('prerender: rendered homepage has no <h1>');
 html = html.replace(MARKER, appHtml);
+
+// FAQPage structured data, generated from the same list the page shows.
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': 'https://neonestx.com/#faq',
+  mainEntity: homeFaqs().map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+html = html.replace(
+  '</head>',
+  `  <script type="application/ld+json">${JSON.stringify(faqLd).replace(/</g, '\\u003c')}</script>\n  </head>`,
+);
 await writeFile(htmlPath, html);
 await rm(path.join(root, 'dist-ssr'), { recursive: true, force: true });
 

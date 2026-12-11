@@ -28,6 +28,14 @@ Common questions:
 - [Smart touch switches and touch panels](https://neonestx.com/smart-switches-touch-panels/): Glass touch switch plates for 4M, 6M and 8M boxes, 3.5", 4" and 6" wall panels, scene controller and gateway.
 - [Retrofit home automation](https://neonestx.com/retrofit-home-automation/): How retrofit controllers make existing switches smart without rewiring, and when to choose retrofit or new wiring.
 
+## Guides
+
+- [What decides the cost of home automation in Mumbai](https://neonestx.com/smart-home-automation-cost-mumbai/): Why Neonest publishes no per-flat price, the factors that move a quote, and how to get an exact figure.
+- [Wired vs wireless home automation](https://neonestx.com/wired-vs-wireless-home-automation/): Side-by-side comparison and which approach fits a new, renovated, finished or rented home.
+- [Smart door lock buying guide](https://neonestx.com/smart-door-lock-buying-guide/): Door fit, unlock methods by model, video locks, battery backup and a model picker.
+- [Voice control guide](https://neonestx.com/smart-home-voice-control-guide/): Using Alexa, Google Home, Apple Home and Siri with a Neonest home, and what works without the internet.
+- [For interior designers, architects and builders](https://neonestx.com/for-interior-designers-builders/): When to involve Neonest, which drawings are needed and what is planned for a client home.
+
 ## Tools
 
 - [Smart home planner](https://neonestx.com/plan-your-smart-home/): Free tool to pick a home size, choose products room by room and send the plan to Neonest for a site visit.

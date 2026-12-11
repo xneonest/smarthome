@@ -38,16 +38,7 @@
       ]
     },
     {
-      "source": "/(products|logos)/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=2592000"
-        }
-      ]
-    },
-    {
-      "source": "/plan-your-smart-home/img/(.*)",
+      "source": "/(.*)\\.(webp|jpg|jpeg|png|svg|ico)",
       "headers": [
         {
           "key": "Cache-Control",

@@ -168,6 +168,8 @@ if (submitted) {
             type="text"
             required
             placeholder="Full Name"
+            aria-label="Full Name"
+            autoComplete="name"
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
               setFormData({
@@ -181,6 +183,8 @@ if (submitted) {
             type="tel"
             required
             placeholder="Phone Number"
+            aria-label="Phone Number"
+            autoComplete="tel"
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
               setFormData({
@@ -194,6 +198,8 @@ if (submitted) {
             type="email"
             required
             placeholder="Email Address"
+            aria-label="Email Address"
+            autoComplete="email"
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
               setFormData({
@@ -206,6 +212,7 @@ if (submitted) {
           <input
             type="text"
             placeholder="City"
+            aria-label="City"
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
               setFormData({
@@ -216,6 +223,7 @@ if (submitted) {
           />
 
           <select
+            aria-label="Project type"
             required
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
@@ -255,6 +263,7 @@ if (submitted) {
           </select>
 
           <select
+            aria-label="Automation type"
             required
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
@@ -285,6 +294,7 @@ if (submitted) {
 
           {formData.automationType && (
             <select
+            aria-label="Present site status"
               required
               className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
               onChange={(e) =>
@@ -318,6 +328,7 @@ if (submitted) {
           <textarea
             rows={5}
             placeholder="Tell us about your project"
+            aria-label="Tell us about your project"
             className="w-full bg-[#1A1A1D] border border-white/10 rounded-2xl px-5 py-4 text-white"
             onChange={(e) =>
               setFormData({
